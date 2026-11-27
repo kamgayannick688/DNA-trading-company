@@ -1,0 +1,64 @@
+{
+  "hero": {
+    "eyebrow": "Nos activités",
+    "title": "Développer des opportunités dans des secteurs variés",
+    "text": "Découvrez les différents domaines à travers lesquels DNA Trading Company crée de la valeur, développe des opportunités d'affaires et construit des partenariats stratégiques."
+  },
+  "indexLabel": "Aller à une activité",
+  "intro": {
+    "title": "Nos domaines d'activité",
+    "p1": "Chez DNA Trading Company, nous croyons au pouvoir des opportunités, de l'innovation et de la collaboration stratégique. Nos activités couvrent différents domaines d'affaires, ce qui nous permet d'explorer de nouveaux marchés, de développer des solutions pratiques et de créer de la valeur dans divers secteurs.",
+    "p2": "Grâce à notre engagement envers la qualité, l'adaptabilité et la croissance durable, nous cherchons à créer des liens solides entre les ressources, les entreprises et les marchés."
+  },
+  "items": {
+    "trade": {
+      "short": "Commerce",
+      "title": "Commerce et commerce international",
+      "text": "DNA Trading Company développe son activité commerciale à travers le commerce de gros, l'import-export, l'approvisionnement et la distribution. Notre objectif est de relier fournisseurs, entreprises et marchés, et de faciliter l'accès aux produits."
+    },
+    "tech": {
+      "short": "Technologie",
+      "title": "Technologie et solutions numériques",
+      "text": "La technologie et les outils numériques sont désormais au cœur du fonctionnement des entreprises. À travers des initiatives technologiques et des solutions numériques, DNA Trading Company vise à soutenir l'efficacité et l'adoption d'approches modernes qui répondent à l'évolution des besoins des entreprises."
+    },
+    "agri": {
+      "short": "Agrobusiness",
+      "title": "Développement de l'agrobusiness",
+      "text": "L'agriculture est un moteur de croissance et de développement économique. DNA Trading Company s'intéresse à la production agricole, à la transformation, à la commercialisation et aux initiatives d'affaires qui s'y rattachent, afin de valoriser les ressources agricoles."
+    },
+    "production": {
+      "short": "Production locale",
+      "title": "Relier la production locale aux marchés",
+      "text": "Nous souhaitons renforcer les liens entre producteurs locaux, fournisseurs, distributeurs et consommateurs, afin que les produits locaux atteignent plus facilement les marchés. Notre approche vise à promouvoir les relations commerciales, à soutenir la distribution des produits et à créer davantage de valeur à partir de la production locale."
+    },
+    "aqua": {
+      "short": "Aquaculture",
+      "title": "Aquaculture et développement de la pêche",
+      "text": "DNA Trading Company considère l'aquaculture et la pêche comme des domaines importants pour le développement des ressources aquatiques. À travers des initiatives spécialisées, nous souhaitons encourager des pratiques aquacoles durables et contribuer à la croissance de la pisciculture et des activités économiques associées."
+    },
+    "construction": {
+      "short": "Construction",
+      "title": "Construction et infrastructures",
+      "text": "DNA Trading Company explore le secteur de la construction et des infrastructures, notamment les projets de bâtiment, les matériaux de construction et les services associés. Notre ambition est de contribuer aux initiatives qui soutiennent le développement des infrastructures et répondent aux besoins de construction."
+    },
+    "logistics": {
+      "short": "Logistique",
+      "title": "Logistique et distribution",
+      "text": "Une logistique et une distribution efficaces jouent un rôle important pour relier les entreprises et les marchés. DNA Trading Company se concentre sur le transport, la coordination de la chaîne d'approvisionnement, l'organisation du fret et la distribution de produits, afin de soutenir la circulation des marchandises et les activités commerciales."
+    },
+    "consulting": {
+      "short": "Conseil",
+      "title": "Conseil aux entreprises et partenariats stratégiques",
+      "text": "DNA Trading Company considère la collaboration et les relations stratégiques comme des moteurs de la croissance des entreprises. Nous souhaitons développer des partenariats solides, identifier de nouvelles perspectives d'affaires et soutenir des initiatives d'entreprise grâce à la coopération, à un engagement professionnel et à une vision partagée du développement durable."
+    }
+  },
+  "aquacare": {
+    "note": "AquaCare, branche spécialisée de DNA Trading Company, est dédiée au développement de l'aquaculture.",
+    "button": "Découvrir AquaCare"
+  },
+  "cta": {
+    "title": "Créons ensemble des opportunités",
+    "text": "Vous recherchez un partenaire commercial fiable ou souhaitez explorer de nouvelles opportunités ? Contactez DNA Trading Company et construisons ensemble des relations d'affaires durables.",
+    "button": "Nous contacter"
+  }
+}

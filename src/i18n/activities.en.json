@@ -1,0 +1,64 @@
+{
+  "hero": {
+    "eyebrow": "Our Activities",
+    "title": "Driving Opportunities Across Diverse Industries",
+    "text": "Discover the different areas through which DNA Trading Company creates value, develops business opportunities and builds strategic partnerships."
+  },
+  "indexLabel": "Jump to an activity",
+  "intro": {
+    "title": "Our Business Areas",
+    "p1": "At DNA Trading Company, we believe in the power of opportunities, innovation and strategic collaboration. Our activities cover different areas of business, allowing us to explore new markets, develop practical solutions and create value across various industries.",
+    "p2": "Through our commitment to quality, adaptability and sustainable growth, we aim to build meaningful connections between resources, businesses and markets."
+  },
+  "items": {
+    "trade": {
+      "short": "Trade",
+      "title": "Commerce and International Trade",
+      "text": "DNA Trading Company develops its commercial activity through wholesale trade, import and export, sourcing and distribution. Our focus is on connecting suppliers, businesses and markets, and on making products easier to access."
+    },
+    "tech": {
+      "short": "Technology",
+      "title": "Technology and Digital Solutions",
+      "text": "Technology and digital tools are now central to how businesses work. Through technology-oriented initiatives and digital solutions, DNA Trading Company aims to support efficiency and the adoption of modern approaches that respond to evolving business needs."
+    },
+    "agri": {
+      "short": "Agribusiness",
+      "title": "Agribusiness Development",
+      "text": "Agriculture is a driver of economic growth and development. DNA Trading Company is interested in agricultural production, processing, commercialization and related business initiatives, adding value to agricultural resources."
+    },
+    "production": {
+      "short": "Local Production",
+      "title": "Connecting Local Production to Markets",
+      "text": "We aim to strengthen the links between local producers, suppliers, distributors and consumers, so that local products reach markets more easily. Our approach focuses on promoting commercial relationships, supporting product distribution and creating greater value from local production."
+    },
+    "aqua": {
+      "short": "Aquaculture",
+      "title": "Aquaculture and Fisheries Development",
+      "text": "DNA Trading Company sees aquaculture and fisheries as important areas for developing aquatic resources. Through specialized initiatives, we aim to encourage sustainable aquaculture practices and contribute to the growth of fish farming and related economic activities."
+    },
+    "construction": {
+      "short": "Construction",
+      "title": "Construction and Infrastructure",
+      "text": "DNA Trading Company is exploring the construction and infrastructure sector, including building projects, construction materials and related services. Our ambition is to contribute to initiatives that support infrastructure development and meet construction needs."
+    },
+    "logistics": {
+      "short": "Logistics",
+      "title": "Logistics and Distribution",
+      "text": "Efficient logistics and distribution play an important role in connecting businesses and markets. DNA Trading Company focuses on transportation, supply chain coordination, freight organization and product distribution, supporting the movement of goods and commercial activities."
+    },
+    "consulting": {
+      "short": "Consulting",
+      "title": "Business Consulting and Strategic Partnerships",
+      "text": "DNA Trading Company values collaboration and strategic relationships as drivers of business growth. We seek to develop meaningful partnerships, identify new business prospects and support business initiatives through cooperation, professional engagement and a shared vision of sustainable development."
+    }
+  },
+  "aquacare": {
+    "note": "AquaCare, a specialized branch of DNA Trading Company, is dedicated to aquaculture development.",
+    "button": "Discover AquaCare"
+  },
+  "cta": {
+    "title": "Let's Create Opportunities Together",
+    "text": "Are you looking for a reliable business partner or interested in exploring new opportunities? Connect with DNA Trading Company and let's build meaningful business relationships.",
+    "button": "Contact Us"
+  }
+}

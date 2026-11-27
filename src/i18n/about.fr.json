@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "label": "À propos de DNA Trading Company",
+    "title": "Découvrez DNA Trading Company",
+    "text": "Découvrez qui nous sommes, ce qui nous anime et la vision qui guide notre engagement à créer une valeur durable et des opportunités concrètes.",
+    "button": "Découvrir notre histoire"
+  },
+  "overview": {
+    "eyebrow": "Qui sommes-nous",
+    "title": "Présentation de l'entreprise",
+    "p1": "DNA Trading Company est une entreprise animée par la volonté de révéler l'immense potentiel de l'Afrique en transformant ses ressources, ses talents et ses opportunités en une valeur économique durable.",
+    "p2": "Des terres fertiles aux abondantes ressources en eau, en passant par les forêts, les richesses minières, les produits agricoles, le potentiel énergétique et l'expertise humaine, l'Afrique regorge de richesses et d'opportunités de croissance.",
+    "p3": "Chez DNA Trading Company, nous sommes convaincus que ces ressources peuvent être valorisées et transformées en véritables opportunités grâce à l'innovation, à la technologie, au commerce et aux partenariats stratégiques.",
+    "p4": "Notre ambition est de relier les ressources aux marchés, les idées aux solutions et les opportunités à un développement économique durable, contribuant ainsi à la croissance et au progrès du Cameroun et de l'Afrique."
+  },
+  "story": {
+    "eyebrow": "Notre parcours",
+    "title": "Notre histoire",
+    "text": "Fondée en 2026, DNA Trading Company est née de l'ambition de bâtir une entreprise dynamique, tournée vers la création de valeur et le développement d'opportunités économiques. Depuis sa création, elle s'appuie sur une vision fondée sur l'innovation, l'esprit d'entreprise et la recherche de nouvelles perspectives de croissance. Animée par la volonté de construire des relations d'affaires durables, l'entreprise s'engage à explorer de nouveaux marchés, à développer des partenariats stratégiques et à proposer des solutions adaptées aux besoins de ses clients et partenaires, tout en contribuant au développement économique du Cameroun."
+  },
+  "vision": {
+    "title": "Notre vision",
+    "text": "Devenir une entreprise de référence, reconnue pour sa capacité à transformer les opportunités en valeur durable, à bâtir des partenariats solides et à contribuer au développement économique du Cameroun et au-delà. DNA Trading Company aspire à construire un avenir où l'innovation, l'esprit d'entreprise et la collaboration ouvrent la voie à une croissance durable et à de nouvelles perspectives."
+  },
+  "mission": {
+    "title": "Notre mission",
+    "text": "La mission de DNA Trading Company est de développer des solutions et des opportunités d'affaires qui répondent aux besoins du marché, tout en créant de la valeur pour ses clients, partenaires et communautés. À travers l'innovation, la qualité de ses services et des partenariats stratégiques, l'entreprise œuvre à établir des relations de confiance, à favoriser la croissance économique et à contribuer à un développement durable."
+  },
+  "values": {
+    "eyebrow": "Ce qui nous guide",
+    "title": "Nos valeurs",
+    "integrity": { "title": "Intégrité", "text": "Agir avec honnêteté, transparence et responsabilité dans toutes nos relations." },
+    "innovation": { "title": "Innovation", "text": "Encourager les idées nouvelles et adopter des approches modernes pour créer de meilleures opportunités." },
+    "excellence": { "title": "Excellence", "text": "Rechercher constamment la qualité et l'amélioration dans nos activités et nos services." },
+    "customer": { "title": "Sens du client", "text": "Être à l'écoute des besoins de nos clients et partenaires afin de leur proposer des solutions adaptées et une expérience satisfaisante." },
+    "professionalism": { "title": "Professionnalisme", "text": "Faire preuve de compétence, de rigueur, de sérieux et de respect dans toutes nos interactions." },
+    "reliability": { "title": "Fiabilité", "text": "Honorer nos engagements et bâtir des relations durables fondées sur la confiance et la constance." },
+    "collaboration": { "title": "Collaboration", "text": "Construire des relations solides fondées sur le partage, la confiance et les partenariats durables." },
+    "sustainability": { "title": "Durabilité", "text": "Privilégier des initiatives responsables qui favorisent une croissance économique durable." }
+  },
+  "approach": {
+    "eyebrow": "Notre façon de travailler",
+    "title": "Notre approche",
+    "text": "Chez DNA Trading Company, nous adoptons une approche fondée sur l'écoute, la compréhension des besoins et la recherche de solutions adaptées. Nous privilégions une collaboration étroite avec nos clients et partenaires, tout en accordant une attention particulière à la qualité, à la fiabilité et au respect de nos engagements. Notre démarche repose sur l'innovation, le professionnalisme et la volonté de créer des relations d'affaires durables, tout en saisissant les opportunités qui favorisent une croissance mutuelle à travers l'Afrique."
+  },
+  "why": {
+    "eyebrow": "Nos atouts",
+    "title": "Pourquoi nous choisir ?",
+    "text": "Choisir DNA Trading Company, c'est faire confiance à une entreprise qui place la satisfaction du client, la qualité et le professionnalisme au cœur de ses priorités. Nous privilégions une approche personnalisée, des relations commerciales fiables et des partenariats durables. Grâce à notre sens de l'écoute, notre capacité d'adaptation et notre volonté constante d'innover, nous cherchons à apporter des réponses adaptées aux besoins de chaque client et partenaire, tout en construisant des opportunités de croissance mutuelle.",
+    "satisfaction": { "title": "Satisfaction du client", "text": "Vos besoins sont au cœur de nos priorités." },
+    "quality": { "title": "Qualité et professionnalisme", "text": "Rigueur et sérieux dans chaque projet." },
+    "relations": { "title": "Relations durables", "text": "Des partenariats fiables, fondés sur la confiance." },
+    "personalized": { "title": "Approche personnalisée", "text": "Des réponses adaptées à chaque client et partenaire." }
+  },
+  "cta": {
+    "title": "Parlons de votre projet",
+    "button": "Nous contacter"
+  }
+}

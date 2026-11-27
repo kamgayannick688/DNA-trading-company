@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "label": "About DNA Trading Company",
+    "title": "Discover DNA Trading Company",
+    "text": "Discover who we are, what drives us and the vision that guides our commitment to creating lasting value and meaningful opportunities.",
+    "button": "Discover Our Story"
+  },
+  "overview": {
+    "eyebrow": "Who We Are",
+    "title": "Company Overview",
+    "p1": "DNA Trading Company is driven by the will to reveal Africa's immense potential by turning its resources, talents and opportunities into lasting economic value.",
+    "p2": "From fertile lands and abundant water resources to forests, mineral wealth, agricultural products, energy potential and human expertise, Africa is full of riches and opportunities for growth.",
+    "p3": "At DNA Trading Company, we are convinced that these resources can be developed and turned into real opportunities through innovation, technology, trade and strategic partnerships.",
+    "p4": "Our ambition is to connect resources with markets, ideas with solutions and opportunities with sustainable economic development, thereby contributing to the growth and progress of Cameroon and Africa."
+  },
+  "story": {
+    "eyebrow": "Our Journey",
+    "title": "Our Story",
+    "text": "Founded in 2026, DNA Trading Company was born from the ambition to build a dynamic company focused on creating value and developing economic opportunities. Since its creation, it has relied on a vision founded on innovation, entrepreneurial spirit and the search for new growth prospects. Driven by the will to build lasting business relationships, the company is committed to exploring new markets, developing strategic partnerships and offering solutions adapted to the needs of its clients and partners, while contributing to the economic development of Cameroon."
+  },
+  "vision": {
+    "title": "Our Vision",
+    "text": "To become a reference company, recognized for its ability to turn opportunities into lasting value, build strong partnerships and contribute to the economic development of Cameroon and beyond. DNA Trading Company aspires to build a future where innovation, entrepreneurial spirit and collaboration pave the way for sustainable growth and new prospects."
+  },
+  "mission": {
+    "title": "Our Mission",
+    "text": "The mission of DNA Trading Company is to develop business solutions and opportunities that meet market needs while creating value for its clients, partners and communities. Through innovation, quality of service and strategic partnerships, the company works to establish relationships of trust, promote economic growth and contribute to sustainable development."
+  },
+  "values": {
+    "eyebrow": "What Guides Us",
+    "title": "Our Core Values",
+    "integrity": { "title": "Integrity", "text": "Acting with honesty, transparency and responsibility in all our relationships." },
+    "innovation": { "title": "Innovation", "text": "Encouraging new ideas and adopting modern approaches to create better opportunities." },
+    "excellence": { "title": "Excellence", "text": "Constantly pursuing quality and improvement in our activities and services." },
+    "customer": { "title": "Customer Focus", "text": "Listening to the needs of our clients and partners to offer suitable solutions and a satisfying experience." },
+    "professionalism": { "title": "Professionalism", "text": "Showing competence, rigor, seriousness and respect in all our interactions." },
+    "reliability": { "title": "Reliability", "text": "Honoring our commitments and building lasting relationships based on trust and consistency." },
+    "collaboration": { "title": "Collaboration", "text": "Building strong relationships based on sharing, trust and lasting partnerships." },
+    "sustainability": { "title": "Sustainability", "text": "Favoring responsible initiatives that promote sustainable economic growth." }
+  },
+  "approach": {
+    "eyebrow": "How We Work",
+    "title": "Our Approach",
+    "text": "At DNA Trading Company, we take an approach based on listening, understanding needs and finding suitable solutions. We favor close collaboration with our clients and partners, paying particular attention to quality, reliability and respect for our commitments. Our approach rests on innovation, professionalism and the desire to create lasting business relationships, while seizing opportunities that promote mutual growth across Africa."
+  },
+  "why": {
+    "eyebrow": "Our Strengths",
+    "title": "Why Choose Us?",
+    "text": "Choosing DNA Trading Company means trusting a company that puts customer satisfaction, quality and professionalism at the heart of its priorities. We favor a personalized approach, reliable business relationships and lasting partnerships. Thanks to our listening skills, our adaptability and our constant will to innovate, we seek to provide answers adapted to the needs of each client and partner, while building opportunities for mutual growth.",
+    "satisfaction": { "title": "Customer Satisfaction", "text": "Your needs are at the heart of our priorities." },
+    "quality": { "title": "Quality and Professionalism", "text": "Rigor and seriousness in every project." },
+    "relations": { "title": "Lasting Relationships", "text": "Reliable partnerships built on trust." },
+    "personalized": { "title": "Personalized Approach", "text": "Answers adapted to each client and partner." }
+  },
+  "cta": {
+    "title": "Let's talk about your project",
+    "button": "Contact Us"
+  }
+}

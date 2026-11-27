@@ -1,0 +1,22 @@
+﻿{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "activities": "Nos activités",
+    "products": "Produits et services",
+    "contact": "Contactez-nous",
+    "getInTouch": "Prenez contact"
+  },
+  "footer": {
+    "tagline": "Votre partenaire dans plusieurs secteurs d'activité.",
+    "pages": "Pages",
+    "legal": "Mentions légales",
+    "rights": "Tous droits réservés.",
+    "intro": "Une entreprise dynamique axée sur la création de valeur, le développement d'opportunités d'affaires et la construction de partenariats stratégiques.",
+    "quickLinks": "Liens rapides",
+    "contactInfo": "Coordonnées",
+    "email": "E-mail",
+    "branch": "Notre branche",
+    "website": "Site web"
+  }
+}

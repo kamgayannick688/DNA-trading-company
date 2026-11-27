@@ -1,0 +1,22 @@
+﻿{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "activities": "Activities",
+    "products": "Products & Services",
+    "contact": "Contact Us",
+    "getInTouch": "Get in Touch"
+  },
+  "footer": {
+    "tagline": "Your partner across diverse business sectors.",
+    "pages": "Pages",
+    "legal": "Legal Notice",
+    "rights": "All Rights Reserved.",
+    "intro": "A dynamic enterprise focused on creating value, developing business opportunities and building strategic partnerships.",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Information",
+    "email": "Email",
+    "branch": "Our Branch",
+    "website": "Website"
+  }
+}

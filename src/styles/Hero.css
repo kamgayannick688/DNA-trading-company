@@ -1,0 +1,63 @@
+.hero {
+  position: relative; overflow: hidden;
+  background: var(--navy); color: var(--white);
+  display: flex; align-items: center;
+}
+.hero--md { min-height: 430px; }
+.hero--lg { min-height: calc(100vh - 72px); min-height: calc(100svh - 72px); }
+
+/* 1. Photo with slow zoom (Ken Burns) */
+.hero__image {
+  position: absolute; inset: 0;
+  background-size: cover; background-position: center;
+  animation: kenburns 22s ease-in-out infinite alternate;
+}
+@keyframes kenburns {
+  from { transform: scale(1); }
+  to   { transform: scale(1.15) translate(-1.5%, -1%); }
+}
+
+/* 2. Navy filter with moving gradient */
+.hero__gradient {
+  position: absolute; inset: 0;
+  background: linear-gradient(120deg, rgba(7,55,99,0.92), rgba(12,80,140,0.78), rgba(7,55,99,0.92));
+  background-size: 200% 200%;
+  animation: gradientMove 14s ease infinite;
+}
+@keyframes gradientMove {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* 3. Floating green shapes */
+.hero__shapes span {
+  position: absolute; border-radius: 50%;
+  background: rgba(32, 182, 90, 0.18);
+  animation: float 12s ease-in-out infinite;
+}
+.hero__shapes span:nth-child(1) { width: 180px; height: 180px; top: 10%; left: 6%;  animation-delay: 0s; }
+.hero__shapes span:nth-child(2) { width: 90px;  height: 90px;  top: 65%; left: 18%; animation-delay: -3s; }
+.hero__shapes span:nth-child(3) { width: 260px; height: 260px; top: 55%; right: 8%; animation-delay: -6s; }
+.hero__shapes span:nth-child(4) { width: 70px;  height: 70px;  top: 15%; right: 22%; animation-delay: -9s; }
+.hero__shapes span:nth-child(5) { width: 120px; height: 120px; top: 40%; left: 48%; animation-delay: -2s; opacity: 0.6; }
+@keyframes float {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50%      { transform: translateY(-40px) scale(1.08); }
+}
+
+/* 4. Text appears one line after another */
+.hero__content { position: relative; z-index: 2; padding: 60px 0; }
+.hero__content > * { animation: pageEnter 0.8s ease both; }
+.hero__content > *:nth-child(1) { animation-delay: 0.1s; }
+.hero__content > *:nth-child(2) { animation-delay: 0.3s; }
+.hero__content > *:nth-child(3) { animation-delay: 0.5s; }
+.hero__content > *:nth-child(4) { animation-delay: 0.7s; }
+
+.hero__label {
+  color: var(--green); font-weight: 700; font-size: 0.85rem;
+  letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 14px;
+}
+.hero h1 { color: var(--white); font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.15; max-width: 800px; }
+.hero__text { color: rgba(255, 255, 255, 0.88); font-size: 1.1rem; max-width: 620px; margin-top: 18px; }
+.hero__actions { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 30px; }
