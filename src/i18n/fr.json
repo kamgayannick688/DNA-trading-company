@@ -3,9 +3,7 @@
     "home": "Accueil",
     "about": "À propos",
     "activities": "Nos activités",
-    "products": "Produits et services",
-    "contact": "Contactez-nous",
-    "getInTouch": "Prenez contact"
+    "contact": "Contactez-nous"
   },
   "footer": {
     "tagline": "Votre partenaire dans plusieurs secteurs d'activité.",
@@ -18,5 +16,55 @@
     "email": "E-mail",
     "branch": "Notre branche",
     "website": "Site web"
+  },
+  "about": {
+    "hero": {
+      "label": "DNA Trading Company",
+      "title": "À propos de nous",
+      "subtitle": "Qui nous sommes, ce qui nous anime et la vision qui guide notre engagement.",
+      "cta": "Faire connaissance",
+      "imageAlt": "DNA Trading Company"
+    },
+    "intro": {
+      "label": "Notre présentation",
+      "title": "Qui sommes-nous ?",
+      "p1": "DNA Trading Company est une entreprise animée par la volonté de révéler l'immense potentiel de l'Afrique en transformant ses ressources, ses talents et ses atouts en une valeur économique durable.",
+      "p2": "Des terres fertiles aux abondantes ressources en eau, en passant par les forêts, les richesses minières, les produits agricoles, le potentiel énergétique et l'expertise humaine, l'Afrique regorge de richesses et de perspectives de croissance.",
+      "p3": "Chez DNA Trading Company, nous sommes convaincus que ces ressources peuvent être valorisées et transformées en véritables leviers de développement grâce à l'innovation, à la technologie, au commerce et aux partenariats stratégiques.",
+      "p4": "Notre ambition est de relier les ressources aux marchés, les idées aux solutions et les initiatives à un développement économique durable, contribuant ainsi à la croissance et au progrès du Cameroun et de l'Afrique.",
+      "imageAlt": "DNA Trading Company : ressources, commerce et développement en Afrique"
+    },
+    "team": {
+      "label": "Les personnes derrière DNA",
+      "title": "Notre équipe",
+      "photoSoon": "Photo à venir",
+      "descSoon": "Description à venir",
+      "members": {
+        "dave": { "name": "Dave Manimben", "role": "Fondateur" },
+        "christian": { "name": "Christian", "role": "Directeur général" }
+      }
+    },
+    "values": {
+      "label": "Ce qui nous guide",
+      "title": "Nos valeurs",
+      "items": {
+        "integrity": {
+          "title": "Intégrité",
+          "text": "Faire preuve d'honnêteté, de transparence et d'éthique dans les relations et les opérations commerciales."
+        },
+        "innovation": {
+          "title": "Innovation",
+          "text": "Encourager la créativité, les idées nouvelles et l'amélioration continue pour concevoir des solutions efficaces."
+        },
+        "reliability": {
+          "title": "Fiabilité",
+          "text": "Bâtir la confiance par la constance, la responsabilité et l'engagement à tenir ses promesses."
+        },
+        "sustainability": {
+          "title": "Durabilité",
+          "text": "Promouvoir des pratiques commerciales responsables et un développement à long terme qui génèrent une valeur pérenne."
+        }
+      }
+    }
   }
 }

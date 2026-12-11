@@ -1,15 +1,8 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { pages } from "../config/navigation";
 import "../styles/navbar.css";
-
-const links = [
-  { to: "/", key: "home" },
-  { to: "/about", key: "about" },
-  { to: "/activities", key: "activities" },
-  { to: "/products-services", key: "products" },
-  { to: "/contact", key: "contact" },
-];
 
 export default function Navbar() {
   const { t, i18n } = useTranslation();
@@ -37,7 +30,7 @@ export default function Navbar() {
       <div className="container navbar__inner">
         <Link to="/" className="navbar__logo" onClick={close} aria-label="DNA Trading Company">
           {logoOk ? (
-            <img src="/images/logo.png" alt="DNA Trading Company" onError={() => setLogoOk(false)} />
+            <img src="/images/logo-light.png" alt="DNA Trading Company" onError={() => setLogoOk(false)} />
           ) : (
             <span>DNA <em>Trading</em> Company</span>
           )}
@@ -45,10 +38,10 @@ export default function Navbar() {
 
         <nav>
           <ul className={`navbar__menu ${open ? "is-open" : ""}`}>
-            {links.map((l) => (
-              <li key={l.to}>
-                <NavLink to={l.to} end={l.to === "/"} className="navbar__link" onClick={close}>
-                  {t(`nav.${l.key}`)}
+            {pages.map((p) => (
+              <li key={p.key}>
+                <NavLink to={p.path} end={p.path === "/"} className="navbar__link" onClick={close}>
+                  {t(p.labelKey)}
                 </NavLink>
               </li>
             ))}
@@ -56,11 +49,7 @@ export default function Navbar() {
               <button className={i18n.language === "en" ? "is-active" : ""} onClick={() => changeLang("en")}>EN</button>
               <button className={i18n.language === "fr" ? "is-active" : ""} onClick={() => changeLang("fr")}>FR</button>
             </li>
-            <li>
-              <Link to="/contact" className="btn btn--green navbar__cta" onClick={close}>
-                {t("nav.getInTouch")}
-              </Link>
-            </li>
+            
           </ul>
         </nav>
 

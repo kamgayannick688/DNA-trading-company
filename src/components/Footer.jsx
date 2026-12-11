@@ -1,30 +1,38 @@
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { pages } from "../config/navigation";
 import "../styles/footer.css";
 
 export default function Footer() {
   const { t } = useTranslation();
+  const year = new Date().getFullYear();
+
   return (
     <footer className="footer">
-      <div className="container footer__grid">
-        <div>
-          <h3 className="footer__brand">DNA <span>Trading</span> Company</h3>
-          <p>{t("footer.tagline")}</p>
+      <div className="container footer__inner">
+        <div className="footer__brand">
+          <p className="footer__name">
+            DNA <em>Trading</em> Company
+          </p>
+          <p className="footer__tagline">{t("footer.tagline")}</p>
         </div>
-        <div>
-          <h4>{t("footer.pages")}</h4>
+
+        <nav className="footer__nav" aria-label={t("footer.pages")}>
           <ul>
-            <li><Link to="/">{t("nav.home")}</Link></li>
-            <li><Link to="/about">{t("nav.about")}</Link></li>
-            <li><Link to="/activities">{t("nav.activities")}</Link></li>
-            <li><Link to="/products-services">{t("nav.products")}</Link></li>
-            <li><Link to="/contact">{t("nav.contact")}</Link></li>
+            {pages.map((p) => (
+              <li key={p.key}>
+                <Link to={p.path}>{t(p.labelKey)}</Link>
+              </li>
+            ))}
           </ul>
-        </div>
+        </nav>
       </div>
+
       <div className="footer__bottom">
         <div className="container">
-          © 2026 DNA Trading Company. {t("footer.rights")}
+          <p>
+            © {year} DNA Trading Company — {t("footer.rights")}
+          </p>
         </div>
       </div>
     </footer>

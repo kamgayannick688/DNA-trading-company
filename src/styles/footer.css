@@ -1,13 +1,85 @@
-﻿.footer { background: var(--navy); color: rgba(255, 255, 255, 0.85); padding-top: 56px; }
-.footer__grid { display: grid; grid-template-columns: 2fr 1fr; gap: 40px; padding-bottom: 40px; }
-.footer h3, .footer h4 { color: var(--white); margin-bottom: 14px; }
-.footer__brand span { color: var(--green); }
-.footer ul { list-style: none; }
-.footer li { margin-bottom: 8px; }
-.footer a { color: rgba(255, 255, 255, 0.85); text-decoration: none; transition: color 0.2s; }
-.footer a:hover { color: var(--green); }
-.footer__bottom {
-  border-top: 1px solid rgba(255, 255, 255, 0.15);
-  padding: 18px 0; font-size: 0.85rem;
+﻿/* ===== Footer: premium flat ===== */
+.footer {
+  background: var(--navy);
+  color: rgba(255, 255, 255, 0.8);
 }
-@media (max-width: 700px) { .footer__grid { grid-template-columns: 1fr; } }
+
+.footer__inner {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 48px;
+  padding-top: 72px;
+  padding-bottom: 56px;
+}
+
+/* Brand */
+.footer__name {
+  margin: 0 0 14px;
+  font-family: var(--font-title);
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--white);
+}
+.footer__name em {
+  font-style: normal;
+  color: var(--green);
+}
+.footer__tagline {
+  max-width: 420px;
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Page links */
+.footer__title {
+  margin: 0 0 18px;
+  font-family: var(--font-title);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--green);
+}
+.footer__nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.footer__nav li + li {
+  margin-top: 12px;
+}
+.footer__nav a {
+  font-size: 0.95rem;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.8);
+  transition: color 0.25s ease;
+}
+.footer__nav a:hover {
+  color: var(--green);
+}
+
+/* Bottom bar */
+.footer__bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+.footer__bottom .container {
+  padding-top: 22px;
+  padding-bottom: 22px;
+}
+.footer__bottom p {
+  margin: 0;
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+@media (max-width: 700px) {
+  .footer__inner {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding-top: 56px;
+    padding-bottom: 40px;
+  }
+}

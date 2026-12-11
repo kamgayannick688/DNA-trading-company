@@ -3,9 +3,7 @@
     "home": "Home",
     "about": "About Us",
     "activities": "Activities",
-    "products": "Products & Services",
-    "contact": "Contact Us",
-    "getInTouch": "Get in Touch"
+    "contact": "Contact Us"
   },
   "footer": {
     "tagline": "Your partner across diverse business sectors.",
@@ -18,5 +16,55 @@
     "email": "Email",
     "branch": "Our Branch",
     "website": "Website"
+  },
+  "about": {
+        "hero": {
+      "label": "DNA Trading Company",
+      "title": "About Us",
+      "subtitle": "Who we are, what drives us and the vision behind our commitment.",
+      "cta": "Get to know us",
+      "imageAlt": "DNA Trading Company"
+    },
+    "intro": {
+      "label": "DNA Trading Company",
+      "title": "Who We Are",
+      "p1": "DNA Trading Company is driven by the determination to reveal Africa's immense potential by transforming its resources, talents and assets into lasting economic value.",
+      "p2": "From fertile land and abundant water resources to forests, mineral wealth, agricultural products, energy potential and human expertise, Africa abounds in wealth and growth prospects.",
+      "p3": "At DNA Trading Company, we are convinced that these resources can be enhanced and turned into genuine development levers through innovation, technology, trade and strategic partnerships.",
+      "p4": "Our ambition is to connect resources to markets, ideas to solutions and initiatives to sustainable economic development, contributing to the growth and progress of Cameroon and Africa.",
+      "imageAlt": "DNA Trading Company: resources, trade and development in Africa"
+    },
+    "team": {
+      "label": "The people behind DNA",
+      "title": "Meet Our Team",
+      "photoSoon": "Photo coming soon",
+      "descSoon": "Description coming soon",
+      "members": {
+        "dave": { "name": "Dave Manimben", "role": "Founder" },
+        "christian": { "name": "Christian", "role": "Chief Executive Officer" }
+      }
+    },
+    "values": {
+      "label": "What guides us",
+      "title": "Our Core Values",
+      "items": {
+        "integrity": {
+          "title": "Integrity",
+          "text": "Demonstrating honesty, transparency and ethical conduct in business relationships and operations."
+        },
+        "innovation": {
+          "title": "Innovation",
+          "text": "Encouraging creative thinking, new ideas and continuous improvement to develop effective solutions."
+        },
+        "reliability": {
+          "title": "Reliability",
+          "text": "Building trust through consistency, responsibility and commitment to delivering on promises."
+        },
+        "sustainability": {
+          "title": "Sustainability",
+          "text": "Promoting responsible business practices and long-term development that create enduring value."
+        }
+      }
+    }
   }
 }
