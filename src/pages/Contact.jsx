@@ -1,7 +1,12 @@
-﻿export default function Contact() {
+﻿import ContactHero from "../components/contact/ContactHero";
+import ContactCards from "../components/contact/ContactCards";
+import "../styles/contact.css";
+
+export default function Contact() {
   return (
-    <section className="container section page-enter">
-      <h1>Contact</h1>
-    </section>
+    <div className="page-enter ct">
+      <ContactHero />
+      <ContactCards />
+    </div>
   );
 }

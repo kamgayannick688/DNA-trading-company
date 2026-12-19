@@ -3,7 +3,7 @@ import useReveal from "../../hooks/useReveal";
 import ValueIcon from "./ValueIcon";
 import { values } from "../../data/valuesData";
 
-// "Nos valeurs" section: four value cards, driven by valuesData.js.
+// Values section: four equal cards, driven by valuesData.js.
 export default function AboutValues() {
   const { t } = useTranslation();
   const ref = useReveal();
@@ -12,10 +12,11 @@ export default function AboutValues() {
     <section className="section abv" ref={ref}>
       <div className="container">
         <header className="abv__head">
-          <span className="eyebrow rv">{t("about.values.label")}</span>
-          <h2 className="rv" style={{ "--d": "0.08s" }}>
-            {t("about.values.title")}
-          </h2>
+          <h2 className="rv">{t("about.values.title")}</h2>
+          <span className="abv__bar rv" style={{ "--d": "0.06s" }}></span>
+          <p className="abv__text rv" style={{ "--d": "0.12s" }}>
+            {t("about.values.text")}
+          </p>
         </header>
 
         <div className="abv__grid">

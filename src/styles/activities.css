@@ -1,0 +1,436 @@
+/* =====================================================
+   ACTIVITIES PAGE (premium flat design)
+   Sections: easy settings, scroll-in, hero, today,
+   tomorrow, responsive
+   ===================================================== */
+
+
+/* ===== EASY SETTINGS: change numbers here ===== */
+.act {
+  --act-hero-height: var(--hero-height, 440px);
+  --act-block-space: clamp(36px, 4.5vw, 56px);
+  --act-card-gap: 20px;
+  --act-card-pad: 28px;
+  --act-photo-min: 360px;
+}
+
+
+/* ===== Scroll-in animation ===== */
+.act .rv {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+  transition-delay: var(--d, 0s);
+}
+
+.act .is-visible .rv,
+.act .rv.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+
+/* ===== Short green line under titles ===== */
+.act-bar {
+  display: block;
+  width: 56px;
+  height: 4px;
+  margin: 20px 0 24px;
+  background: var(--green);
+}
+
+
+/* =====================================================
+   HERO
+   ===================================================== */
+.ach {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: var(--act-hero-height);
+  background: var(--navy);
+  overflow: hidden;
+}
+
+.ach__art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.ach__c1 { fill: var(--green); opacity: 0.16; }
+.ach__c2 { fill: var(--green); opacity: 0.22; }
+.ach__c3 { fill: var(--green); opacity: 0.14; }
+
+.ach__waves path {
+  fill: none;
+  stroke: var(--white);
+  stroke-width: 2;
+  opacity: 0.22;
+  animation: achDrift 14s linear infinite;
+}
+
+.ach__waves path:nth-child(2) { animation-duration: 20s; opacity: 0.16; }
+.ach__waves path:nth-child(3) { animation-duration: 26s; opacity: 0.1; }
+
+@keyframes achDrift {
+  to { transform: translateX(-150px); }
+}
+
+.ach__content {
+  position: relative;
+  padding-top: 56px;
+  padding-bottom: 56px;
+}
+
+.ach__title {
+  max-width: 18ch;
+  margin: 0;
+  color: var(--white);
+  animation: achUp 0.8s ease both;
+}
+
+.ach__bar {
+  display: block;
+  width: 64px;
+  height: 4px;
+  margin: 24px 0;
+  background: var(--green);
+  animation: achUp 0.8s 0.1s ease both;
+}
+
+.ach__subtitle {
+  max-width: 600px;
+  margin: 0;
+  font-size: clamp(1rem, 1.7vw, 1.2rem);
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.9);
+  animation: achUp 0.8s 0.2s ease both;
+}
+
+@keyframes achUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
+}
+
+
+/* =====================================================
+   SECTION HEADINGS (both sections)
+   ===================================================== */
+.act-head {
+  max-width: 680px;
+  margin-bottom: var(--act-block-space);
+}
+
+.act-head h2 { margin: 0; }
+
+.act-head__text {
+  margin: 0;
+  color: var(--muted);
+}
+
+.act-sub {
+  margin: 0 0 12px;
+}
+
+
+/* =====================================================
+   TODAY: Aqua Care
+   ===================================================== */
+
+/* --- text on the left, photo on the right --- */
+.act-aqua {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(32px, 5vw, 72px);
+  align-items: stretch;
+}
+
+.act-badge {
+  display: inline-block;
+  margin-bottom: 18px;
+  padding: 6px 12px;
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--green);
+  border: 1px solid var(--green);
+}
+
+.act-aqua__title {
+  margin: 0 0 20px;
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  color: var(--navy);
+}
+
+.act-aqua__text p {
+  color: var(--muted);
+}
+
+.act-aqua__text strong {
+  font-weight: 700;
+  color: var(--navy);
+}
+
+/* --- photo slot (navy block with a fish until the photo exists) --- */
+.act-aqua__media {
+  position: relative;
+  min-height: var(--act-photo-min);
+  background: var(--navy);
+  overflow: hidden;
+}
+
+.act-aqua__media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.act-aqua__fish {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 34%;
+  transform: translate(-50%, -50%);
+  fill: rgba(255, 255, 255, 0.18);
+}
+
+/* --- key question --- */
+.act-figures {
+  margin-top: var(--act-block-space);
+}
+
+.act-question {
+  margin: 0;
+  padding-left: 22px;
+  border-left: 4px solid var(--green);
+  font-family: var(--font-title);
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--navy);
+}
+
+/* --- obstacles --- */
+.act-block {
+  margin-top: var(--act-block-space);
+}
+
+.act-lead {
+  margin: 0 0 28px;
+  color: var(--muted);
+}
+
+.act-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--act-card-gap);
+}
+
+.act-card {
+  position: relative;
+  padding: var(--act-card-pad);
+  padding-top: calc(var(--act-card-pad) + 18px);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--green);
+}
+
+.act-card__num {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  font-family: var(--font-title);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #8d9aa7;
+}
+
+.act-card__title {
+  margin: 0 0 10px;
+  font-family: var(--font-title);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.act-card__text {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+/* --- vision + response --- */
+.act-duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--act-card-gap);
+  margin-top: var(--act-block-space);
+}
+
+.act-panel {
+  padding: clamp(28px, 4vw, 44px);
+}
+
+.act-panel p {
+  margin: 0 0 14px;
+}
+
+.act-panel p:last-child { margin-bottom: 0; }
+
+.act-panel--light {
+  background: var(--grey);
+  border: 1px solid var(--line);
+}
+
+.act-panel--light p { color: var(--muted); }
+.act-panel--light .act-sub { color: var(--navy); }
+
+.act-panel--navy {
+  background: var(--navy);
+}
+
+.act-panel--navy .act-sub { color: var(--white); }
+.act-panel--navy p { color: rgba(255, 255, 255, 0.88); }
+
+/* --- key sentence --- */
+.act-quote-wrap {
+  margin-top: var(--act-block-space);
+}
+
+.act-quote {
+  margin: 0;
+  padding: clamp(28px, 4vw, 44px);
+  background: var(--grey);
+  border-left: 6px solid var(--green);
+}
+
+.act-quote__text {
+  margin: 0 0 12px;
+  font-family: var(--font-title);
+  font-size: clamp(1.4rem, 3vw, 2.1rem);
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--navy);
+}
+
+.act-quote__sub {
+  max-width: 720px;
+  margin: 0;
+  color: var(--muted);
+}
+
+/* --- partnership + link --- */
+.act-partner-wrap {
+  margin-top: var(--act-card-gap);
+}
+
+.act-partner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: clamp(28px, 4vw, 44px);
+  border: 1px solid var(--line);
+}
+
+.act-partner__text { max-width: 720px; }
+.act-partner__text p { margin: 0 0 10px; color: var(--muted); }
+.act-partner__text p:last-child { margin-bottom: 0; }
+.act-partner .act-sub { color: var(--navy); }
+.act-partner .btn { flex: none; }
+
+
+/* =====================================================
+   TOMORROW: future areas
+   ===================================================== */
+.act-future {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--act-card-gap);
+}
+
+.fc {
+  position: relative;
+  padding: 40px var(--act-card-pad) 34px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.fc::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--green);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+.fc:hover::before { transform: scaleX(1); }
+
+.fc__num {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  font-family: var(--font-title);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #8d9aa7;
+}
+
+.fc__icon {
+  width: 52px;
+  height: 52px;
+  margin-bottom: 26px;
+  color: var(--green);
+}
+
+.fi {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.fc__title {
+  margin: 0 0 10px;
+  font-weight: 600;
+}
+
+.fc__text {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+@media (max-width: 1000px) {
+  .act-future { grid-template-columns: repeat(2, 1fr); }
+  .act-cards { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 800px) {
+  .act-aqua { grid-template-columns: 1fr; }
+  .act-aqua__media { min-height: 0; aspect-ratio: 4 / 3; }
+  .act-duo { grid-template-columns: 1fr; }
+  .act-partner { flex-direction: column; align-items: flex-start; }
+}
+
+@media (max-width: 600px) {
+  .act-future { grid-template-columns: 1fr; }
+}

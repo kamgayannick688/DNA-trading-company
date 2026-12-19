@@ -8,31 +8,29 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="footer">
-      <div className="container footer__inner">
-        <div className="footer__brand">
-          <p className="footer__name">
-            DNA <em>Trading</em> Company
-          </p>
-          <p className="footer__tagline">{t("footer.tagline")}</p>
+    <footer className="ft">
+      <div className="container ft__inner">
+        <div className="ft__brand">
+          <Link to="/" aria-label="DNA Trading Company">
+            <img
+              className="ft__logo"
+              src="/images/logo-light.png"
+              alt="DNA Trading Company"
+            />
+          </Link>
+          <p className="ft__tagline">{t("footer.tagline")}</p>
         </div>
 
-        <nav className="footer__nav" aria-label={t("footer.pages")}>
-          <ul>
-            {pages.map((p) => (
-              <li key={p.key}>
-                <Link to={p.path}>{t(p.labelKey)}</Link>
-              </li>
-            ))}
-          </ul>
+        <nav className="ft__links" aria-label={t("footer.pages")}>
+          {pages.map((p) => (
+            <Link key={p.key} to={p.path}>{t(p.labelKey)}</Link>
+          ))}
         </nav>
       </div>
 
-      <div className="footer__bottom">
+      <div className="ft__bottom">
         <div className="container">
-          <p>
-            © {year} DNA Trading Company — {t("footer.rights")}
-          </p>
+          <p>&copy; {year} DNA Trading Company &mdash; {t("footer.rights")}</p>
         </div>
       </div>
     </footer>

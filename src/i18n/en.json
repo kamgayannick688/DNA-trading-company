@@ -6,65 +6,221 @@
     "contact": "Contact Us"
   },
   "footer": {
-    "tagline": "Your partner across diverse business sectors.",
+    "tagline": "We are building today the opportunities that will shape Africa's economy tomorrow.",
     "pages": "Pages",
     "legal": "Legal Notice",
-    "rights": "All Rights Reserved.",
-    "intro": "A dynamic enterprise focused on creating value, developing business opportunities and building strategic partnerships.",
-    "quickLinks": "Quick Links",
-    "contactInfo": "Contact Information",
-    "email": "Email",
-    "branch": "Our Branch",
-    "website": "Website"
+    "rights": "All Rights Reserved."
   },
   "about": {
-        "hero": {
-      "label": "DNA Trading Company",
-      "title": "About Us",
-      "subtitle": "Who we are, what drives us and the vision behind our commitment.",
-      "cta": "Get to know us",
-      "imageAlt": "DNA Trading Company"
+    "hero": {
+      "title": "Discover DNA Trading Company",
+      "subtitle": "A fresh outlook on the continent, shared energy and the will to bring to life every spark that can improve our communities' daily lives."
     },
     "intro": {
-      "label": "DNA Trading Company",
       "title": "Who We Are",
-      "p1": "DNA Trading Company is driven by the determination to reveal Africa's immense potential by transforming its resources, talents and assets into lasting economic value.",
-      "p2": "From fertile land and abundant water resources to forests, mineral wealth, agricultural products, energy potential and human expertise, Africa abounds in wealth and growth prospects.",
-      "p3": "At DNA Trading Company, we are convinced that these resources can be enhanced and turned into genuine development levers through innovation, technology, trade and strategic partnerships.",
-      "p4": "Our ambition is to connect resources to markets, ideas to solutions and initiatives to sustainable economic development, contributing to the growth and progress of Cameroon and Africa.",
-      "imageAlt": "DNA Trading Company: resources, trade and development in Africa"
+      "imageAlt": "Resources, trade and development in Africa",
+      "p1": "DNA Trading Company is a company driven by the desire to unlock Africa's immense potential by transforming its resources, talents and assets into sustainable economic value.",
+      "p2": "From fertile lands and abundant water resources to forests, mineral wealth, agricultural products, energy potential and human expertise, Africa abounds in wealth and growth prospects.",
+      "p3": "At DNA Trading Company, we believe these resources can be developed and turned into genuine development levers through innovation, technology, trade and strategic partnerships.",
+      "p4": "Our ambition is to connect resources to markets, ideas to solutions, and initiatives to sustainable economic development, thereby contributing to the growth and progress of Cameroon and Africa."
     },
     "team": {
-      "label": "The people behind DNA",
-      "title": "Meet Our Team",
+      "title": "THE VISION BEHIND DNA",
+      "text": "At DNA Trading Company, we believe that meaningful progress is built through capable people, strong leadership and purposeful collaboration. Our team embodies these principles, combining knowledge, commitment and strategic insight to drive our operations and shape the company's future.",
       "photoSoon": "Photo coming soon",
       "descSoon": "Description coming soon",
-      "members": {
-        "dave": { "name": "Dave Manimben", "role": "Founder" },
-        "christian": { "name": "Christian", "role": "Chief Executive Officer" }
+            "members": {
+        "dave": {
+          "name": "Dave Elombe Manimben",
+          "role": "Founder",
+          "desc": "An aquaculture expert with a strong interest in sustainable development and agricultural innovation, Dave Elobe Manimben brings technical knowledge and strategic insight to the development of initiatives that unlock opportunities in aquaculture and fisheries."
+        },
+        "christian": {
+          "name": "Njoko Christian",
+          "role": "Chief Executive Officer",
+          "desc": "With a strong background in technology and digital solutions, Christian brings technical expertise and a problem-solving mindset to the development of innovative solutions that support the company's activities and objectives."
+        }
       }
     },
     "values": {
-      "label": "What guides us",
       "title": "Our Core Values",
+      "text": "Fundamental principles that steer our actions, decisions and professional relationships.",
       "items": {
         "integrity": {
           "title": "Integrity",
-          "text": "Demonstrating honesty, transparency and ethical conduct in business relationships and operations."
+          "text": "Acting with honesty, transparency and ethical principles in all our relationships and activities."
         },
         "innovation": {
           "title": "Innovation",
-          "text": "Encouraging creative thinking, new ideas and continuous improvement to develop effective solutions."
+          "text": "Encouraging creativity, new ideas and continuous improvement to develop solutions suited to tomorrow's challenges."
         },
         "reliability": {
           "title": "Reliability",
-          "text": "Building trust through consistency, responsibility and commitment to delivering on promises."
+          "text": "Earning trust through consistency, responsibility and commitment to our promises."
         },
         "sustainability": {
           "title": "Sustainability",
-          "text": "Promoting responsible business practices and long-term development that create enduring value."
+          "text": "Favouring thoughtful practices and an approach built to last, a source of lasting progress."
         }
       }
+    }
+  },
+  "activities": {
+    "hero": {
+      "title": "A concrete present, an ambitious future",
+      "subtitle": "An initiative already under way, broader ambitions and a clear course for the years ahead."
+    },
+    "today": {
+      "title": "Current Operations",
+      "intro": "We are actively working towards strengthening local fish production through aquaculture development.",
+      "aqua": {
+        "badge": "An initiative created by DNA Trading Company",
+        "title": "Cameroon has the potential. The production gap remains.",
+        "p1": "The country has considerable natural resources and a growing appetite for fish, yet local output still falls short of national consumption needs.",
+        "imports": "In 2025, the country imported approximately <b>267,259 tonnes of frozen marine fish</b>, at a cost of <b>230.8 billion FCFA</b>. Import volumes rose by about <b>29.1%</b> compared with 2024.",
+        "p2": "In 2026, growing local production remains a national priority, with government programmes setting targets and backing the sector's expansion.",
+        "question": "With its water resources, land and market demand, why does Cameroon still produce so little fish at home?"
+      },
+      "challenges": {
+        "title": "Understanding the obstacles",
+        "intro": "Despite this potential, fish farming runs into three major barriers:",
+        "items": [
+          {
+            "title": "Technical knowledge gap",
+            "text": "Success requires practical expertise, sound feeding strategies and effective farm management. Many newcomers start without enough preparation, exposing their operations to avoidable losses and making profitability hard to gauge."
+          },
+          {
+            "title": "Restricted access to financing",
+            "text": "Without reliable operational and production data, lenders struggle to assess such projects. Fish farmers and agricultural entrepreneurs therefore find it hard to secure the funds needed to grow their farms."
+          },
+          {
+            "title": "Distance and lack of transparency",
+            "text": "Many individuals and businesses want to invest but cannot be on site to supervise their farms. Without dependable monitoring and reporting, following operations and investment performance becomes difficult."
+          }
+        ]
+      },
+      "vision": {
+        "title": "Our vision",
+        "p1": "We picture a sector where anyone, an individual or a company, can set up and run a fish farm without necessarily having prior experience.",
+        "p2": "We also see a more transparent, better structured industry in which financial institutions can understand, assess and fund projects thanks to reliable operating information."
+      },
+      "response": {
+        "title": "Aqua Care's response",
+        "p1": "To tackle these obstacles, DNA Trading Company created Aqua Care, an ecosystem devoted to the growth of aquaculture in Cameroon and across Africa.",
+        "p2": "Aqua Care sets out to make fish farming more accessible, structured and transparent by connecting fish farmers, agricultural investors, financial institutions, microfinance institutions, input distributors and other stakeholders.",
+        "p3": "Through it, we hope to contribute to stronger local production and a more organised, sustainable ecosystem."
+      },
+      "quote": {
+        "text": "One tonne produced locally is one tonne less to import.",
+        "sub": "Strengthening domestic output is a chance to support economic activity and lessen reliance on imported fish."
+      },
+      "partner": {
+        "title": "Be part of the change",
+        "text": "Fish farmer, agricultural investor, bank, microfinance institution, input distributor, public or private organisation: we welcome partnerships that can move this field forward.",
+        "text2": "Together, we can build a stronger sector in Cameroon and Africa.",
+        "cta": "Discover Aqua Care",
+        "url": "https://aquacare.tech/"
+      }
+    },
+    "tomorrow": {
+      "title": "Our Future Ambitions",
+      "intro": "DNA Trading Company holds ambitions beyond its present initiative. These are the fields we intend to enter in the future; none is presented as already operating.",
+      "items": [
+        {
+          "title": "Commerce and International Trade",
+          "text": "Broaden our trading activity, ease commercial flows and open business prospects across different markets."
+        },
+        {
+          "title": "Technology and Digital Solutions",
+          "text": "Explore technological tools and digital avenues that can serve companies and economic life."
+        },
+        {
+          "title": "Agribusiness Development",
+          "text": "Look into openings across farming, food production, processing and related value chains."
+        },
+        {
+          "title": "Logistics and Distribution",
+          "text": "Build services around transport, supply chains and distribution."
+        }
+      ]
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Let's talk about your project",
+      "subtitle": "An idea, a question or a wish to work together: write to us and we will gladly reply."
+    },
+    "intro": {
+      "title": "Choose your channel",
+      "text": "Whichever you prefer, these options put you in direct touch with the team."
+    },
+    "whatsapp": {
+      "title": "WhatsApp",
+      "text": "Chat with us live from your phone.",
+      "cta": "Start a chat"
+    },
+    "email": {
+      "title": "Email",
+      "text": "Give us the details of your request and we will read it carefully.",
+      "cta": "Write to us"
+    },
+    "hours": {
+      "title": "Hours",
+      "text": "You can reach us during these times."
+    }
+    },
+    "home": {
+    "hero": {
+      "title": "Building opportunities and creating value for our communities",
+      "subtitle": "From Cameroon to the whole continent, we connect resources to markets and ideas to solutions, determined to help every useful initiative grow.",
+      "primary": "Explore our initiatives",
+      "secondary": "Get to know us"
+    },
+    "who": {
+      "title": "A company focused on Africa's potential",
+      "link": "Learn more",
+      "chipsTitle": "The assets we want to develop",
+      "chips": [
+        "Fertile lands",
+        "Water resources",
+        "Forests",
+        "Mineral wealth",
+        "Agricultural products",
+        "Energy potential",
+        "Human expertise"
+      ]
+    },
+    "today": {
+      "title": "Our current initiative",
+      "link": "See the details",
+      "quoteLabel": "Our conviction",
+      "stats": [
+        {
+          "value": "267,259 t",
+          "label": "of frozen marine fish imported in 2025 (approximately)"
+        },
+        {
+          "value": "230.8 bn FCFA",
+          "label": "spent on those imports"
+        },
+        {
+          "value": "+29.1%",
+          "label": "in import volume compared with 2024 (approximately)"
+        }
+      ]
+    },
+    "values": {
+      "title": "What guides us"
+    },
+    "future": {
+      "title": "The horizons ahead",
+      "text": "Four fields we intend to explore, none of them presented as already operating.",
+      "link": "Explore it all"
+    },
+    "closing": {
+      "title": "A project, an idea, a partnership?",
+      "text": "Write to us: we would be glad to discuss it with you.",
+      "cta": "Write to us"
     }
   }
 }

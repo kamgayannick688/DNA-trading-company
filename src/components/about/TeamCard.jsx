@@ -1,46 +1,43 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 
-// One person card. Used for the large founder card and for the regular cards.
-export default function TeamCard({ member, delay = 0 }) {
+// One person block: role bar, then round photo on the left and text on the right.
+// The description comes from about.team.members.<key>.desc in fr.json / en.json.
+// Until you add it, "Description à venir" / "Description coming soon" is shown.
+export default function TeamCard({ member, delay }) {
   const { t } = useTranslation();
-  const [imgOk, setImgOk] = useState(true);
-
+  const [missing, setMissing] = useState(false);
   const base = `about.team.members.${member.key}`;
   const name = t(`${base}.name`);
-  const role = t(`${base}.role`);
-  // Shows "Description à venir" until a real "desc" text is added in the JSON files.
-  const desc = t(`${base}.desc`, { defaultValue: t("about.team.descSoon") });
 
   return (
-    <article
-      className={`tc rv ${member.featured ? "tc--featured" : ""}`}
-      style={{ "--d": `${delay}s` }}
-    >
-      <div className="tc__photo">
-        {imgOk ? (
-          <img
-            src={member.photo}
-            alt={name}
-            loading="lazy"
-            style={{ objectPosition: member.focus }}
-            onError={() => setImgOk(false)}
-          />
-        ) : (
-          <div className="tc__placeholder">
-            <svg viewBox="0 0 64 64" aria-hidden="true">
-              <circle cx="32" cy="24" r="11" />
-              <path d="M10 58c0-13 10-21 22-21s22 8 22 21z" />
-            </svg>
-            <span>{t("about.team.photoSoon")}</span>
-          </div>
-        )}
-      </div>
+    <article className="pb rv" style={{ "--d": delay }}>
+      <h3 className="pb__bar">{t(`${base}.role`)}</h3>
 
-      <div className="tc__body">
-        <h3 className="tc__name">{name}</h3>
-        <p className="tc__role">{role}</p>
-        <p className="tc__desc">{desc}</p>
+      <div className="pb__row">
+        <div className="pb__photo">
+          {!missing ? (
+            <img
+              src={member.photo}
+              alt={name}
+              style={{ objectPosition: member.focus }}
+              onError={() => setMissing(true)}
+            />
+          ) : (
+            <svg className="pb__silhouette" viewBox="0 0 100 100" aria-hidden="true">
+              <circle cx="50" cy="38" r="18" />
+              <path d="M14 100c0-24 16-38 36-38s36 14 36 38z" />
+            </svg>
+          )}
+        </div>
+
+        <div className="pb__body">
+          <h4 className="pb__name">{name}</h4>
+          <span className="pb__line"></span>
+          <p className="pb__desc">
+            {t(`${base}.desc`, { defaultValue: t("about.team.descSoon") })}
+          </p>
+        </div>
       </div>
     </article>
   );

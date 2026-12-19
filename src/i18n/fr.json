@@ -6,65 +6,221 @@
     "contact": "Contactez-nous"
   },
   "footer": {
-    "tagline": "Votre partenaire dans plusieurs secteurs d'activité.",
+    "tagline": "Nous bâtissons aujourd'hui les opportunités qui feront l'économie africaine de demain.",
     "pages": "Pages",
     "legal": "Mentions légales",
-    "rights": "Tous droits réservés.",
-    "intro": "Une entreprise dynamique axée sur la création de valeur, le développement d'opportunités d'affaires et la construction de partenariats stratégiques.",
-    "quickLinks": "Liens rapides",
-    "contactInfo": "Coordonnées",
-    "email": "E-mail",
-    "branch": "Notre branche",
-    "website": "Site web"
+    "rights": "Tous droits réservés."
   },
   "about": {
     "hero": {
-      "label": "DNA Trading Company",
-      "title": "À propos de nous",
-      "subtitle": "Qui nous sommes, ce qui nous anime et la vision qui guide notre engagement.",
-      "cta": "Faire connaissance",
-      "imageAlt": "DNA Trading Company"
+      "title": "Découvrez DNA Trading Company",
+      "subtitle": "Un regard neuf sur le continent, une énergie partagée et la volonté de faire vivre chaque élan capable d'améliorer le quotidien de nos communautés."
     },
     "intro": {
-      "label": "Notre présentation",
       "title": "Qui sommes-nous ?",
+      "imageAlt": "Ressources, commerce et développement en Afrique",
       "p1": "DNA Trading Company est une entreprise animée par la volonté de révéler l'immense potentiel de l'Afrique en transformant ses ressources, ses talents et ses atouts en une valeur économique durable.",
       "p2": "Des terres fertiles aux abondantes ressources en eau, en passant par les forêts, les richesses minières, les produits agricoles, le potentiel énergétique et l'expertise humaine, l'Afrique regorge de richesses et de perspectives de croissance.",
       "p3": "Chez DNA Trading Company, nous sommes convaincus que ces ressources peuvent être valorisées et transformées en véritables leviers de développement grâce à l'innovation, à la technologie, au commerce et aux partenariats stratégiques.",
-      "p4": "Notre ambition est de relier les ressources aux marchés, les idées aux solutions et les initiatives à un développement économique durable, contribuant ainsi à la croissance et au progrès du Cameroun et de l'Afrique.",
-      "imageAlt": "DNA Trading Company : ressources, commerce et développement en Afrique"
+      "p4": "Notre ambition est de relier les ressources aux marchés, les idées aux solutions et les initiatives à un développement économique durable, contribuant ainsi à la croissance et au progrès du Cameroun et de l'Afrique."
     },
     "team": {
-      "label": "Les personnes derrière DNA",
-      "title": "Notre équipe",
+      "title": "LA VISION À L'ORIGINE DE DNA",
+      "text": "Chez DNA Trading Company, nous sommes convaincus que le progrès durable repose sur des personnes compétentes, un leadership fort et une collaboration porteuse de sens. Notre équipe incarne ces valeurs en réunissant savoir-faire, engagement et vision stratégique pour piloter nos activités et façonner l'avenir de l'entreprise.",
       "photoSoon": "Photo à venir",
       "descSoon": "Description à venir",
-      "members": {
-        "dave": { "name": "Dave Manimben", "role": "Fondateur" },
-        "christian": { "name": "Christian", "role": "Directeur général" }
+            "members": {
+        "dave": {
+          "name": "Dave Elombe Manimben",
+          "role": "Fondateur",
+          "desc": "Expert en aquaculture, animé par un intérêt profond pour le développement durable et l'innovation agricole, Dave Elobe Manimben met son expertise technique et sa vision stratégique au service d'initiatives qui contribuent au développement de l'aquaculture et de la pêche."
+        },
+        "christian": {
+          "name": "Njoko Christian",
+          "role": "Directeur général",
+          "desc": "Doté de solides compétences dans le domaine des technologies et des solutions numériques, Christian apporte son expertise technique et son esprit d'analyse au développement de solutions innovantes qui soutiennent les activités et les objectifs de l'entreprise."
+        }
       }
     },
     "values": {
-      "label": "Ce qui nous guide",
       "title": "Nos valeurs",
+      "text": "Des principes fondamentaux qui orientent nos actions, nos décisions et nos relations professionnelles.",
       "items": {
         "integrity": {
           "title": "Intégrité",
-          "text": "Faire preuve d'honnêteté, de transparence et d'éthique dans les relations et les opérations commerciales."
+          "text": "Agir avec honnêteté, transparence et éthique dans toutes nos relations et activités."
         },
         "innovation": {
           "title": "Innovation",
-          "text": "Encourager la créativité, les idées nouvelles et l'amélioration continue pour concevoir des solutions efficaces."
+          "text": "Encourager la créativité, les idées nouvelles et l'amélioration continue pour concevoir des solutions adaptées aux défis de demain."
         },
         "reliability": {
           "title": "Fiabilité",
-          "text": "Bâtir la confiance par la constance, la responsabilité et l'engagement à tenir ses promesses."
+          "text": "Instaurer la confiance grâce à la constance, au sens des responsabilités et au respect de nos engagements."
         },
         "sustainability": {
           "title": "Durabilité",
-          "text": "Promouvoir des pratiques commerciales responsables et un développement à long terme qui génèrent une valeur pérenne."
+          "text": "Privilégier des pratiques réfléchies et une approche inscrite dans la durée, source de progrès pérenne."
         }
       }
+    }
+  },
+  "activities": {
+    "hero": {
+      "title": "Un présent concret, un avenir ambitieux",
+      "subtitle": "Une initiative déjà engagée, des ambitions plus larges et un cap clair pour les années à venir."
+    },
+    "today": {
+      "title": "Opérations en cours",
+      "intro": "Nous œuvrons activement au renforcement de la production locale de poisson à travers le développement de l’aquaculture.",
+      "aqua": {
+        "badge": "Initiative créée par DNA Trading Company",
+        "title": "Le Cameroun a le potentiel. L'écart de production demeure.",
+        "p1": "Le pays dispose de ressources naturelles considérables et d'une demande croissante en poisson, pourtant la production locale reste insuffisante pour couvrir les besoins de consommation nationaux.",
+        "imports": "En 2025, le pays a importé environ <b>267 259 tonnes de poisson marin congelé</b>, soit une dépense de <b>230,8 milliards FCFA</b>. Les volumes importés ont progressé d'environ <b>29,1 %</b> par rapport à 2024.",
+        "p2": "En 2026, l'essor de la production locale demeure une priorité nationale : des programmes gouvernementaux fixent des objectifs et soutiennent la croissance de la filière.",
+        "question": "Avec ses ressources en eau, ses terres et la demande du marché, pourquoi le Cameroun produit-il encore si peu de poisson sur son sol ?"
+      },
+      "challenges": {
+        "title": "Comprendre les freins",
+        "intro": "Malgré ce potentiel, l'élevage de poissons se heurte à trois obstacles majeurs :",
+        "items": [
+          {
+            "title": "Compétences techniques insuffisantes",
+            "text": "Réussir exige une expertise pratique, une alimentation bien pensée et une gestion rigoureuse de l'exploitation. Beaucoup de porteurs de projet se lancent sans préparation suffisante, ce qui expose leur activité à des pertes évitables et rend la rentabilité difficile à mesurer."
+          },
+          {
+            "title": "Accès restreint au financement",
+            "text": "Faute de données fiables sur l'exploitation et la production, les institutions financières peinent à évaluer ce type de projet. Éleveurs et entrepreneurs agricoles ont donc du mal à obtenir les fonds nécessaires pour développer leur ferme."
+          },
+          {
+            "title": "Éloignement et manque de transparence",
+            "text": "Nombre de particuliers et d'entreprises souhaitent investir mais ne peuvent pas être présents pour superviser leur ferme. Sans suivi ni rapports fiables, il devient difficile de connaître l'état des opérations et la performance de l'investissement."
+          }
+        ]
+      },
+      "vision": {
+        "title": "Notre vision",
+        "p1": "Nous imaginons un secteur où chacun, particulier ou entreprise, peut créer et gérer une ferme piscicole sans forcément avoir d'expérience préalable.",
+        "p2": "Nous voyons aussi une filière plus transparente et mieux structurée, où les institutions financières comprennent, évaluent et financent plus facilement les projets grâce à des informations d'exploitation fiables."
+      },
+      "response": {
+        "title": "La réponse d'Aqua Care",
+        "p1": "Pour lever ces obstacles, DNA Trading Company a créé Aqua Care, un écosystème dédié au développement de l'aquaculture au Cameroun et à travers l'Afrique.",
+        "p2": "Aqua Care veut rendre l'élevage de poissons plus accessible, structuré et transparent, en mettant en relation éleveurs, investisseurs agricoles, institutions financières, établissements de microfinance, distributeurs d'intrants et autres acteurs de la filière.",
+        "p3": "Par cette initiative, nous souhaitons contribuer à l'essor de la production locale et à l'émergence d'un écosystème mieux organisé et durable."
+      },
+      "quote": {
+        "text": "Une tonne produite localement, c'est une tonne de moins à importer.",
+        "sub": "Renforcer la production nationale est une chance de soutenir l'activité économique et de réduire la dépendance au poisson importé."
+      },
+      "partner": {
+        "title": "Participez au changement",
+        "text": "Éleveur, investisseur agricole, banque, établissement de microfinance, distributeur d'intrants, organisation publique ou privée : nous accueillons les partenariats qui peuvent faire progresser ce domaine.",
+        "text2": "Ensemble, nous pouvons bâtir un secteur plus solide au Cameroun et en Afrique.",
+        "cta": "Découvrir Aqua Care",
+        "url": "https://aquacare.tech/"
+      }
+    },
+    "tomorrow": {
+      "title": "Nos Ambitions futures",
+      "intro": "DNA Trading Company nourrit des ambitions plus larges que son initiative actuelle. Voici les domaines dans lesquels nous comptons nous engager à l'avenir ; aucun n'est présenté comme déjà en activité.",
+      "items": [
+        {
+          "title": "Commerce et échanges internationaux",
+          "text": "Élargir nos échanges, faciliter les flux commerciaux et ouvrir des perspectives d'affaires sur différents marchés."
+        },
+        {
+          "title": "Technologie et solutions numériques",
+          "text": "Explorer des outils technologiques et des pistes numériques au service des entreprises et de la vie économique."
+        },
+        {
+          "title": "Développement agro-industriel",
+          "text": "Étudier les possibilités offertes par l'agriculture, la production alimentaire, la transformation et les chaînes de valeur associées."
+        },
+        {
+          "title": "Logistique et distribution",
+          "text": "Bâtir des services autour du transport, de la chaîne d'approvisionnement et de la distribution."
+        }
+      ]
+    }
+    },
+  "contact": {
+    "hero": {
+      "title": "Parlons de votre projet",
+      "subtitle": "Une idée, une question ou l'envie de collaborer : écrivez-nous, nous vous répondrons avec plaisir."
+    },
+    "intro": {
+      "title": "Choisissez votre canal",
+      "text": "Selon votre préférence, ces moyens vous mettent directement en relation avec l'équipe."
+    },
+    "whatsapp": {
+      "title": "WhatsApp",
+      "text": "Échangez avec nous en direct depuis votre téléphone.",
+      "cta": "Démarrer une discussion"
+    },
+    "email": {
+      "title": "E-mail",
+      "text": "Détaillez votre demande, nous la lirons avec attention.",
+      "cta": "Nous écrire"
+    },
+    "hours": {
+      "title": "Horaires",
+      "text": "Nous sommes joignables durant ces plages."
+    }
+    },
+    "home": {
+    "hero": {
+      "title": "Bâtir des opportunités et créer de la valeur pour nos communautés",
+      "subtitle": "Du Cameroun à l'ensemble du continent, nous relions les ressources aux marchés et les idées aux solutions, avec la volonté de faire grandir chaque initiative utile.",
+      "primary": "Découvrir nos initiatives",
+      "secondary": "Nous découvrir"
+    },
+    "who": {
+      "title": "Une entreprise tournée vers le potentiel de l'Afrique",
+      "link": "Faire connaissance",
+      "chipsTitle": "Les atouts que nous voulons valoriser",
+      "chips": [
+        "Terres fertiles",
+        "Ressources en eau",
+        "Forêts",
+        "Richesses minières",
+        "Produits agricoles",
+        "Potentiel énergétique",
+        "Expertise humaine"
+      ]
+    },
+    "today": {
+      "title": "Notre initiative actuelle",
+      "link": "Voir le détail",
+      "quoteLabel": "Notre conviction",
+      "stats": [
+        {
+          "value": "267 259 t",
+          "label": "de poisson marin congelé importées en 2025 (environ)"
+        },
+        {
+          "value": "230,8 Mds FCFA",
+          "label": "dépensés pour ces importations"
+        },
+        {
+          "value": "+29,1 %",
+          "label": "de volumes importés par rapport à 2024 (environ)"
+        }
+      ]
+    },
+    "values": {
+      "title": "Ce qui nous guide"
+    },
+    "future": {
+      "title": "Les horizons à venir",
+      "text": "Quatre domaines que nous comptons explorer, sans les présenter comme des activités déjà en place.",
+      "link": "Tout découvrir"
+    },
+    "closing": {
+      "title": "Un projet, une idée, un partenariat ?",
+      "text": "Écrivez-nous : nous serons heureux d'en discuter avec vous.",
+      "cta": "Nous écrire"
     }
   }
 }

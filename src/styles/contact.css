@@ -1,0 +1,207 @@
+/* =====================================================
+   CONTACT PAGE (premium flat design)
+   Sections: easy settings, scroll-in, hero, cards,
+   responsive
+   ===================================================== */
+
+
+/* ===== EASY SETTINGS: change numbers here ===== */
+.ct {
+  --ct-hero-height: clamp(300px, 40vh, 400px);
+  --ct-head-space: clamp(32px, 4vw, 48px);
+  --ct-card-gap: 20px;
+  --ct-card-pad: 32px;
+  --ct-card-width: 360px;
+}
+
+
+/* ===== Scroll-in animation ===== */
+.ct .rv {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+  transition-delay: var(--d, 0s);
+}
+
+.ct .is-visible .rv,
+.ct .rv.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+
+/* =====================================================
+   HERO
+   ===================================================== */
+.cth {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: var(--ct-hero-height);
+  background: var(--navy);
+  overflow: hidden;
+}
+
+.cth__art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.cth__c1 { fill: var(--green); opacity: 0.16; }
+.cth__c2 { fill: var(--green); opacity: 0.22; }
+.cth__c3 { fill: var(--green); opacity: 0.14; }
+
+.cth__bubbles path {
+  fill: none;
+  stroke: var(--white);
+  stroke-width: 2;
+  opacity: 0.25;
+}
+
+.cth__b1 { animation: cthFloat 9s ease-in-out infinite; }
+.cth__b2 { animation: cthFloat 11s ease-in-out infinite reverse; }
+
+@keyframes cthFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-14px); }
+}
+
+.cth__content {
+  position: relative;
+  padding-top: 56px;
+  padding-bottom: 56px;
+}
+
+.cth__title {
+  max-width: 18ch;
+  margin: 0;
+  color: var(--white);
+  animation: cthUp 0.8s ease both;
+}
+
+.cth__bar {
+  display: block;
+  width: 64px;
+  height: 4px;
+  margin: 24px 0;
+  background: var(--green);
+  animation: cthUp 0.8s 0.1s ease both;
+}
+
+.cth__subtitle {
+  max-width: 600px;
+  margin: 0;
+  font-size: clamp(1rem, 1.7vw, 1.2rem);
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.9);
+  animation: cthUp 0.8s 0.2s ease both;
+}
+
+@keyframes cthUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
+}
+
+
+/* =====================================================
+   CARDS
+   ===================================================== */
+.ctc__head {
+  max-width: 640px;
+  margin-bottom: var(--ct-head-space);
+}
+
+.ctc__head h2 { margin: 0; }
+
+.ctc__bar {
+  display: block;
+  width: 56px;
+  height: 4px;
+  margin: 20px 0 24px;
+  background: var(--green);
+}
+
+.ctc__text {
+  margin: 0;
+  color: var(--muted);
+}
+
+.ctc__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, var(--ct-card-width)));
+  gap: var(--ct-card-gap);
+}
+
+.cc {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: var(--ct-card-pad);
+  background: var(--white);
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.cc::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--green);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+.cc:hover::before { transform: scaleX(1); }
+
+.cc__icon {
+  width: 52px;
+  height: 52px;
+  margin-bottom: 24px;
+  color: var(--green);
+}
+
+.ci {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.cc__title {
+  margin: 0 0 10px;
+  font-weight: 600;
+}
+
+.cc__text {
+  margin: 0 0 18px;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.cc__value {
+  margin: 0 0 24px;
+  font-family: var(--font-title);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--navy);
+  overflow-wrap: anywhere;
+}
+
+.cc .btn {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+@media (max-width: 600px) {
+  .ctc__grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,38 @@
+/* =====================================================
+   HERO BACKDROP (shared by the page banners)
+   Photo + navy overlay. Hidden until the photo exists.
+   ===================================================== */
+
+/* ===== EASY SETTING: overlay strength ===== */
+:root {
+  --hero-overlay: rgba(7, 55, 99, 0.78);
+}
+
+.hbd {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.hbd__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.hbd__overlay {
+  position: absolute;
+  inset: 0;
+  background: var(--hero-overlay);
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.hbd--photo .hbd__img,
+.hbd--photo .hbd__overlay {
+  opacity: 1;
+}

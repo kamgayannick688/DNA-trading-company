@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 
-// Adds the class "is-visible" to the element once it scrolls into view.
-// Children with the class "rv" then fade up (styles come with about.css / theme.css).
+// Adds the class "is-visible" to an element once it scrolls into view.
+// Children with the class "rv" then fade up (the styles are in about.css).
 export default function useReveal() {
   const ref = useRef(null);
 

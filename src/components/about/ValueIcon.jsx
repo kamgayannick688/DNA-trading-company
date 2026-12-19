@@ -1,10 +1,15 @@
 // Simple flat line icons for the company values.
-// To add an icon: add a new entry to "paths" with the same key used in valuesData.js.
+// To add an icon: add an entry to "paths" with the same key used in valuesData.js.
 const paths = {
-  shield: (
+  scale: (
     <>
-      <path d="M24 4 L40 10 V22 C40 33 33 41 24 44 C15 41 8 33 8 22 V10 Z" />
-      <path d="M17 24 L22 29 L31 18" />
+      <path d="M24 7 V40" />
+      <path d="M15 41 H33" />
+      <path d="M9 14 H39" />
+      <path d="M9 14 L4 27 M9 14 L14 27" />
+      <path d="M4 27 H14 a5 5 0 0 1 -10 0" />
+      <path d="M39 14 L34 27 M39 14 L44 27" />
+      <path d="M34 27 H44 a5 5 0 0 1 -10 0" />
     </>
   ),
   bulb: (

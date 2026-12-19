@@ -17,7 +17,8 @@
   /* Manrope for titles; Inter for paragraphs, buttons and navigation */
   --font-title: "Manrope", sans-serif;
   --font-body: "Inter", sans-serif;
-  --space-section: clamp(72px, 10vw, 128px);
+  --space-section: clamp(32px, 4vw, 52px);
+  --hero-height: 555px;
 }
 
 *,
@@ -129,4 +130,11 @@ a { color: inherit; }
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+/* ===== Same banner height on every page ===== */
+.app .abh,
+.app .ach,
+.app .cth,
+.app .hh {
+  min-height: var(--hero-height);
 }

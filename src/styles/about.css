@@ -1,30 +1,124 @@
-/* ---------- Hero banner ---------- */
+/* ==========================================================================
+   ABOUT PAGE (premium flat)
+   Sections, in order:
+     1. Easy settings
+     2. Scroll-in animation
+     3. Section titles
+     4. Hero
+     5. Who we are
+     6. Team
+     7. Values
+     8. Responsive
+   ========================================================================== */
+
+
+/* ==========================================================================
+   1. EASY SETTINGS: change these values to adjust the page quickly
+   ========================================================================== */
+:root {
+  /* Hero */
+  --about-hero-height: clamp(340px, 46vh, 460px);
+  --about-hero-overlay: rgba(7, 55, 99, 0.78);   /* blue tint over your hero photo */
+
+  /* Cards (team and values) */
+  --about-card-border: 1px solid var(--line);
+  --about-card-gap: 24px;
+
+  /* Photos */
+  --about-photo-ratio: 4 / 5;                    /* portrait frame */
+  --about-wide-photo-width: clamp(240px, 28%, 340px);
+
+  /* Green line under titles */
+  --about-bar-width: 56px;
+  --about-bar-height: 4px;
+}
+
+
+/* ==========================================================================
+   2. SCROLL-IN ANIMATION (shared by every section)
+   ========================================================================== */
+.rv {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+  transition-delay: var(--d, 0s);
+}
+
+.is-visible .rv,
+.rv.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+
+/* ==========================================================================
+   3. SECTION TITLES: the short green line under each title
+   ========================================================================== */
+.abi__bar,
+.abt__bar,
+.abv__bar {
+  display: block;
+  width: var(--about-bar-width);
+  height: var(--about-bar-height);
+  margin: 20px 0 28px;
+  background: var(--green);
+}
+
+.abt__head,
+.abv__head {
+  max-width: 640px;
+  margin-bottom: 56px;
+}
+
+.abt__head h2,
+.abv__head h2 {
+  margin: 0;
+}
+
+.abt__text,
+.abv__text {
+  margin: 0;
+  color: var(--muted);
+}
+
+
+/* ==========================================================================
+   4. HERO
+   ========================================================================== */
 .abh {
   position: relative;
   display: flex;
   align-items: center;
-  min-height: clamp(460px, 68vh, 640px);
+  min-height: var(--about-hero-height);
   background: var(--navy);
   overflow: hidden;
 }
-.abh__bg { position: absolute; inset: 0; }
+
+/* --- Your own background photo: public/images/about/hero.jpg --- */
+.abh__bg {
+  position: absolute;
+  inset: 0;
+}
+
 .abh__bg img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   animation: abhZoom 20s ease-in-out infinite alternate;
 }
-@keyframes abhZoom {
-  from { transform: scale(1.04); }
-  to { transform: scale(1.14); }
-}
+
 .abh__overlay {
   position: absolute;
   inset: 0;
-  background: rgba(7, 55, 99, 0.8);
+  background: var(--about-hero-overlay);
 }
 
-/* Flat decoration */
+/* When a photo is shown, the flat shapes are hidden */
+.abh--photo .abh__art {
+  display: none;
+}
+
+/* --- Flat decoration, shown when there is no photo --- */
 .abh__art {
   position: absolute;
   inset: 0;
@@ -32,54 +126,897 @@
   height: 100%;
   pointer-events: none;
 }
-.abh__c1 { fill: var(--green); opacity: 0.16; }
-.abh__c2 { fill: var(--green); opacity: 0.22; }
-.abh__c3 { fill: var(--green); opacity: 0.14; }
-.abh__city rect { fill: var(--white); opacity: 0.07; }
-.abh__wind { fill: var(--white); opacity: 0.3; }
+
+.abh__c1 {
+  fill: var(--green);
+  opacity: 0.16;
+}
+
+.abh__c2 {
+  fill: var(--green);
+  opacity: 0.22;
+}
+
+.abh__c3 {
+  fill: var(--green);
+  opacity: 0.14;
+}
+
+.abh__city rect {
+  fill: var(--white);
+  opacity: 0.07;
+}
+
+.abh__wind {
+  fill: var(--white);
+  opacity: 0.28;
+}
+
 .abh__blades {
   transform-origin: 0 0;
   animation: abhSpin 18s linear infinite;
 }
-@keyframes abhSpin {
-  to { transform: rotate(360deg); }
-}
 
-/* Text */
+/* --- Hero text --- */
 .abh__content {
   position: relative;
-  padding-top: 64px;
-  padding-bottom: 64px;
-  color: var(--white);
+  padding-top: 56px;
+  padding-bottom: 56px;
 }
-.abh__label { animation: abhUp 0.8s ease both; }
+
 .abh__title {
-  max-width: 14ch;
+  max-width: 18ch;
   margin: 0;
   color: var(--white);
-  animation: abhUp 0.8s 0.08s ease both;
+  animation: abhUp 0.8s ease both;
 }
+
 .abh__bar {
   display: block;
   width: 64px;
   height: 4px;
   margin: 24px 0;
   background: var(--green);
-  animation: abhUp 0.8s 0.16s ease both;
-}
-.abh__subtitle {
-  max-width: 580px;
-  margin: 0 0 34px;
-  font-size: clamp(1.05rem, 1.8vw, 1.25rem);
-  line-height: 1.6;
-  color: rgba(255, 255, 255, 0.92);
-  animation: abhUp 0.8s 0.24s ease both;
-}
-.abh__cta { animation: abhUp 0.8s 0.32s ease both; }
-@keyframes abhUp {
-  from { opacity: 0; transform: translateY(18px); }
-  to { opacity: 1; transform: none; }
+  animation: abhUp 0.8s 0.1s ease both;
 }
 
-/* Keeps the "Qui sommes-nous ?" title clear of the fixed navbar after the button scroll */
-.abi { scroll-margin-top: 72px; }
+.abh__subtitle {
+  max-width: 600px;
+  margin: 0;
+  font-size: clamp(1rem, 1.7vw, 1.2rem);
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.9);
+  animation: abhUp 0.8s 0.2s ease both;
+}
+
+/* --- Hero animations --- */
+@keyframes abhZoom {
+  from { transform: scale(1.04); }
+  to   { transform: scale(1.12); }
+}
+
+@keyframes abhSpin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes abhUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: none; }
+}
+
+
+/* ==========================================================================
+   5. WHO WE ARE
+   ========================================================================== */
+/* First paragraph, slightly larger */
+.abi__text .abi__lead {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  font-weight: 500;
+  color: var(--navy);
+}
+
+.abi__text h2 {
+  margin: 0;
+}
+
+.abi__text p {
+  color: var(--muted);
+}
+
+/* First paragraph, slightly larger */
+.abi__text .abi__lead {
+  font-size: 1.15rem;
+  line-height: 1.65;
+  font-weight: 500;
+  color: var(--navy);
+}
+
+.abi__media {
+  position: relative;
+}
+
+/* Photo: public/images/about/intro.jpg */
+.abi__photo {
+  aspect-ratio: var(--about-photo-ratio);
+  background: var(--navy);
+  overflow: hidden;
+}
+
+.abi__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* ==========================================================================
+   6. TEAM
+   ========================================================================== */
+
+/* --- Grid: three per row --- */
+.abt__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  align-items: stretch;
+}
+
+/* --- Card --- */
+.tc {
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: var(--about-card-border);
+}
+
+/* --- Photo --- */
+.tc__photo {
+  position: relative;
+  aspect-ratio: var(--about-photo-ratio);
+  background: var(--navy);
+  overflow: hidden;
+}
+
+.tc__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.tc:hover .tc__photo img {
+  transform: scale(1.05);
+}
+
+/* --- Placeholder shown until the photo file exists --- */
+.tc__placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.tc__placeholder svg {
+  width: 38%;
+  fill: rgba(255, 255, 255, 0.2);
+}
+
+.tc__placeholder span {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* --- Text --- */
+.tc__body {
+  flex: 1;
+  padding: 26px 26px 30px;
+}
+
+.tc__name {
+  margin: 0 0 6px;
+  font-weight: 600;
+}
+
+.tc__name::after {
+  content: "";
+  display: block;
+  width: 28px;
+  height: 3px;
+  margin-top: 12px;
+  background: var(--green);
+  transition: width 0.35s ease;
+}
+
+.tc:hover .tc__name::after {
+  width: 64px;
+}
+
+.tc__role {
+  margin: 14px 0 12px;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--green);
+}
+
+.tc__desc {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+/* --- Wide cards: the founder, and the second person when the team
+       has only two members. Photo beside the text, full row. --- */
+.tc--featured,
+.tc:nth-child(2):last-child {
+  grid-column: 1 / -1;
+  flex-direction: row;
+}
+
+.tc--featured .tc__photo,
+.tc:nth-child(2):last-child .tc__photo {
+  flex: 0 0 var(--about-wide-photo-width);
+}
+
+.tc--featured .tc__body,
+.tc:nth-child(2):last-child .tc__body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(28px, 4vw, 56px);
+}
+
+.tc--featured .tc__name,
+.tc:nth-child(2):last-child .tc__name {
+  font-size: clamp(1.4rem, 2.6vw, 1.8rem);
+}
+
+.tc--featured .tc__desc,
+.tc:nth-child(2):last-child .tc__desc {
+  font-size: 1.05rem;
+}
+
+
+/* ==========================================================================
+   7. VALUES
+   ========================================================================== */
+
+/* --- Grid: four per row --- */
+.abv__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--about-card-gap);
+}
+
+/* --- Card --- */
+.vc {
+  position: relative;
+  padding: 40px 28px 34px;
+  background: var(--white);
+  border: var(--about-card-border);
+  overflow: hidden;
+}
+
+/* Green line that grows across the top on hover */
+.vc::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--green);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+.vc:hover::before {
+  transform: scaleX(1);
+}
+
+/* --- Number, icon, text --- */
+.vc__num {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  font-family: var(--font-title);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #8d9aa7;
+}
+
+.vc__icon {
+  width: 52px;
+  height: 52px;
+  margin-bottom: 26px;
+  color: var(--green);
+}
+
+.vi {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.vc__title {
+  margin: 0 0 10px;
+  font-weight: 600;
+}
+
+.vc__text {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+
+/* ==========================================================================
+   8. RESPONSIVE
+   ========================================================================== */
+
+/* Tablet: two columns */
+@media (max-width: 1000px) {
+  .abv__grid,
+  .abt__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Small tablet and phone: stacked layouts */
+@media (max-width: 800px) {
+  .abi__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .abi__media {
+    max-width: 420px;
+  }
+
+  /* Hero shapes hidden so they never sit behind the text */
+  .abh__city,
+  .abh__wind {
+    display: none;
+  }
+
+  /* Wide team cards: photo above the text */
+  .tc--featured,
+  .tc:nth-child(2):last-child {
+    flex-direction: column;
+  }
+
+  .tc--featured .tc__photo,
+  .tc:nth-child(2):last-child .tc__photo {
+    flex: none;
+    aspect-ratio: 4 / 3;
+  }
+}
+
+/* Phone: one column */
+@media (max-width: 600px) {
+  .abv__grid,
+  .abt__grid {
+    grid-template-columns: 1fr;
+  }
+}/* ==========================================================================
+   ABOUT PAGE (premium flat)
+   Sections, in order:
+     1. Easy settings
+     2. Scroll-in animation
+     3. Section titles
+     4. Hero
+     5. Who we are
+     6. Team
+     7. Values
+     8. Responsive
+   ========================================================================== */
+
+
+/* ==========================================================================
+   1. EASY SETTINGS: change these values to adjust the page quickly
+   ========================================================================== */
+:root {
+  /* Hero */
+  --about-hero-height: clamp(340px, 46vh, 460px);
+  --about-hero-overlay: rgba(7, 55, 99, 0.78);   /* blue tint over your hero photo */
+
+  /* Cards (team and values) */
+  --about-card-border: 1px solid var(--line);
+  --about-card-gap: 24px;
+
+  /* Photos */
+  --about-photo-ratio: 4 / 5;                    /* portrait frame */
+  --about-wide-photo-width: clamp(240px, 28%, 340px);
+
+  /* Green line under titles */
+  --about-bar-width: 56px;
+  --about-bar-height: 4px;
+}
+
+
+/* ==========================================================================
+   2. SCROLL-IN ANIMATION (shared by every section)
+   ========================================================================== */
+.rv {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+  transition-delay: var(--d, 0s);
+}
+
+.is-visible .rv,
+.rv.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+
+/* ==========================================================================
+   3. SECTION TITLES: the short green line under each title
+   ========================================================================== */
+.abi__bar,
+.abt__bar,
+.abv__bar {
+  display: block;
+  width: var(--about-bar-width);
+  height: var(--about-bar-height);
+  margin: 20px 0 28px;
+  background: var(--green);
+}
+
+.abt__head,
+.abv__head {
+  max-width: 640px;
+  margin-bottom: 56px;
+}
+
+.abt__head h2,
+.abv__head h2 {
+  margin: 0;
+}
+
+.abt__text,
+.abv__text {
+  margin: 0;
+  color: var(--muted);
+}
+
+
+/* ==========================================================================
+   4. HERO
+   ========================================================================== */
+.abh {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: var(--about-hero-height);
+  background: var(--navy);
+  overflow: hidden;
+}
+
+/* --- Your own background photo: public/images/about/hero.jpg --- */
+.abh__bg {
+  position: absolute;
+  inset: 0;
+}
+
+.abh__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: abhZoom 20s ease-in-out infinite alternate;
+}
+
+.abh__overlay {
+  position: absolute;
+  inset: 0;
+  background: var(--about-hero-overlay);
+}
+
+/* When a photo is shown, the flat shapes are hidden */
+.abh--photo .abh__art {
+  display: none;
+}
+
+/* --- Flat decoration, shown when there is no photo --- */
+.abh__art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.abh__c1 {
+  fill: var(--green);
+  opacity: 0.16;
+}
+
+.abh__c2 {
+  fill: var(--green);
+  opacity: 0.22;
+}
+
+.abh__c3 {
+  fill: var(--green);
+  opacity: 0.14;
+}
+
+.abh__city rect {
+  fill: var(--white);
+  opacity: 0.07;
+}
+
+.abh__wind {
+  fill: var(--white);
+  opacity: 0.28;
+}
+
+.abh__blades {
+  transform-origin: 0 0;
+  animation: abhSpin 18s linear infinite;
+}
+
+/* --- Hero text --- */
+.abh__content {
+  position: relative;
+  padding-top: 56px;
+  padding-bottom: 56px;
+}
+
+.abh__title {
+  max-width: 18ch;
+  margin: 0;
+  color: var(--white);
+  animation: abhUp 0.8s ease both;
+}
+
+.abh__bar {
+  display: block;
+  width: 64px;
+  height: 4px;
+  margin: 24px 0;
+  background: var(--green);
+  animation: abhUp 0.8s 0.1s ease both;
+}
+
+.abh__subtitle {
+  max-width: 600px;
+  margin: 0;
+  font-size: clamp(1rem, 1.7vw, 1.2rem);
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.9);
+  animation: abhUp 0.8s 0.2s ease both;
+}
+
+/* --- Hero animations --- */
+@keyframes abhZoom {
+  from { transform: scale(1.04); }
+  to   { transform: scale(1.12); }
+}
+
+@keyframes abhSpin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes abhUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: none; }
+}
+
+
+/* ==========================================================================
+   5. WHO WE ARE
+   ========================================================================== */
+.abi__grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;       /* text column | photo column */
+  gap: clamp(40px, 7vw, 96px);
+  align-items: center;
+}
+
+.abi__text h2 {
+  margin: 0;
+}
+
+.abi__text p {
+  color: var(--muted);
+}
+
+/* First paragraph, slightly larger */
+.abi__text .abi__lead {
+  font-size: 1.15rem;
+  line-height: 1.65;
+  font-weight: 500;
+  color: var(--navy);
+}
+
+.abi__media {
+  position: relative;
+}
+
+/* Photo: public/images/about/intro.jpg */
+.abi__photo {
+  aspect-ratio: var(--about-photo-ratio);
+  background: var(--navy);
+  overflow: hidden;
+}
+
+.abi__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* ==========================================================================
+   6. TEAM
+   ========================================================================== */
+
+/* --- Grid: three per row --- */
+.abt__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  align-items: stretch;
+}
+
+/* --- Card --- */
+.tc {
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: var(--about-card-border);
+}
+
+/* --- Photo --- */
+.tc__photo {
+  position: relative;
+  aspect-ratio: var(--about-photo-ratio);
+  background: var(--navy);
+  overflow: hidden;
+}
+
+.tc__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.tc:hover .tc__photo img {
+  transform: scale(1.05);
+}
+
+/* --- Placeholder shown until the photo file exists --- */
+.tc__placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.tc__placeholder svg {
+  width: 38%;
+  fill: rgba(255, 255, 255, 0.2);
+}
+
+.tc__placeholder span {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* --- Text --- */
+.tc__body {
+  flex: 1;
+  padding: 26px 26px 30px;
+}
+
+.tc__name {
+  margin: 0 0 6px;
+  font-weight: 600;
+}
+
+.tc__name::after {
+  content: "";
+  display: block;
+  width: 28px;
+  height: 3px;
+  margin-top: 12px;
+  background: var(--green);
+  transition: width 0.35s ease;
+}
+
+.tc:hover .tc__name::after {
+  width: 64px;
+}
+
+.tc__role {
+  margin: 14px 0 12px;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--green);
+}
+
+.tc__desc {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+/* --- Wide cards: the founder, and the second person when the team
+       has only two members. Photo beside the text, full row. --- */
+.tc--featured,
+.tc:nth-child(2):last-child {
+  grid-column: 1 / -1;
+  flex-direction: row;
+}
+
+.tc--featured .tc__photo,
+.tc:nth-child(2):last-child .tc__photo {
+  flex: 0 0 var(--about-wide-photo-width);
+}
+
+.tc--featured .tc__body,
+.tc:nth-child(2):last-child .tc__body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(28px, 4vw, 56px);
+}
+
+.tc--featured .tc__name,
+.tc:nth-child(2):last-child .tc__name {
+  font-size: clamp(1.4rem, 2.6vw, 1.8rem);
+}
+
+.tc--featured .tc__desc,
+.tc:nth-child(2):last-child .tc__desc {
+  font-size: 1.05rem;
+}
+
+
+/* ==========================================================================
+   7. VALUES
+   ========================================================================== */
+
+/* --- Grid: four per row --- */
+.abv__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--about-card-gap);
+}
+
+/* --- Card --- */
+.vc {
+  position: relative;
+  padding: 40px 28px 34px;
+  background: var(--white);
+  border: var(--about-card-border);
+  overflow: hidden;
+}
+
+/* Green line that grows across the top on hover */
+.vc::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--green);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+.vc:hover::before {
+  transform: scaleX(1);
+}
+
+/* --- Number, icon, text --- */
+.vc__num {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  font-family: var(--font-title);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #8d9aa7;
+}
+
+.vc__icon {
+  width: 52px;
+  height: 52px;
+  margin-bottom: 26px;
+  color: var(--green);
+}
+
+.vi {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.vc__title {
+  margin: 0 0 10px;
+  font-weight: 600;
+}
+
+.vc__text {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+
+/* ==========================================================================
+   8. RESPONSIVE
+   ========================================================================== */
+
+/* Tablet: two columns */
+@media (max-width: 1000px) {
+  .abv__grid,
+  .abt__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Small tablet and phone: stacked layouts */
+@media (max-width: 800px) {
+  .abi__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .abi__media {
+    max-width: 420px;
+  }
+
+  /* Hero shapes hidden so they never sit behind the text */
+  .abh__city,
+  .abh__wind {
+    display: none;
+  }
+
+  /* Wide team cards: photo above the text */
+  .tc--featured,
+  .tc:nth-child(2):last-child {
+    flex-direction: column;
+  }
+
+  .tc--featured .tc__photo,
+  .tc:nth-child(2):last-child .tc__photo {
+    flex: none;
+    aspect-ratio: 4 / 3;
+  }
+}
+
+/* Phone: one column */
+@media (max-width: 600px) {
+  .abv__grid,
+  .abt__grid {
+    grid-template-columns: 1fr;
+  }
+}
